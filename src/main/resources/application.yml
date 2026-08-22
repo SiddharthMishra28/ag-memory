@@ -1,0 +1,20 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: ${MEMORY_DATABASE_URL:jdbc:sqlite:./data/memory.db}
+    driver-class-name: org.sqlite.JDBC
+  sql.init.mode: always
+memory:
+  retrieval:
+    top-k: 8
+    semantic-weight: 0.55
+    lexical-weight: 0.20
+    confidence-weight: 0.10
+    importance-weight: 0.10
+    recency-weight: 0.05
+  embedding:
+    provider: ${EMBEDDING_PROVIDER:mock}
+    base-url: ${EMBEDDING_BASE_URL:}
+    api-key: ${EMBEDDING_API_KEY:}
+    model: ${EMBEDDING_MODEL:text-embedding-3-small}

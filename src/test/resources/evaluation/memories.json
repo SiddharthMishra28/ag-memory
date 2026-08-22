@@ -1,0 +1,98 @@
+[
+  {
+    "type": "REQUIREMENT",
+    "content": "All database migrations must be reversible"
+  },
+  {
+    "type": "REQUIREMENT",
+    "content": "API errors use RFC 7807 problem details"
+  },
+  {
+    "type": "SEMANTIC",
+    "content": "The catalog service owns product records"
+  },
+  {
+    "type": "SEMANTIC",
+    "content": "The gateway enforces rate limiting"
+  },
+  {
+    "type": "PROCEDURAL",
+    "content": "Run ./mvnw verify before a release"
+  },
+  {
+    "type": "PROCEDURAL",
+    "content": "Back up SQLite before schema upgrades"
+  },
+  {
+    "type": "LESSON",
+    "content": "A migration failed when the backup step was skipped"
+  },
+  {
+    "type": "LESSON",
+    "content": "Use UTC timestamps to avoid daylight saving failures"
+  },
+  {
+    "type": "EPISODIC",
+    "content": "Version 2.0 removed the legacy webhook"
+  },
+  {
+    "type": "EPISODIC",
+    "content": "A March deployment had a temporary cache regression"
+  },
+  {
+    "type": "SEMANTIC",
+    "content": "Authentication uses the existing security filter"
+  },
+  {
+    "type": "SEMANTIC",
+    "content": "The front-end supports dark mode"
+  },
+  {
+    "type": "PROCEDURAL",
+    "content": "Use feature flags for risky rollout changes"
+  },
+  {
+    "type": "LESSON",
+    "content": "Do not log customer tokens in diagnostics"
+  },
+  {
+    "type": "EPISODIC",
+    "content": "The summer hackathon demo used sample data"
+  },
+  {
+    "type": "SEMANTIC",
+    "content": "The search index refreshes every five minutes"
+  },
+  {
+    "type": "PROCEDURAL",
+    "content": "Restart workers after changing queue configuration"
+  },
+  {
+    "type": "LESSON",
+    "content": "Integration tests require an available Docker daemon"
+  },
+  {
+    "type": "EPISODIC",
+    "content": "The old payment provider was retired"
+  },
+  {
+    "type": "SEMANTIC",
+    "content": "Metrics are exported on port 9090"
+  },
+  {
+    "type": "SEMANTIC",
+    "content": "The team lunch is on Thursday"
+  },
+  {
+    "type": "EPISODIC",
+    "content": "The mascot is a blue otter"
+  },
+  {
+    "type": "LESSON",
+    "content": "Conflicting requirements should be superseded explicitly"
+  },
+  {
+    "type": "PROCEDURAL",
+    "content": "Check tenant IDs in every retrieval query"
+  }
+]
