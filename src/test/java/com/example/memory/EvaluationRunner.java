@@ -1,0 +1,3 @@
+package com.example.memory;
+/** Minimal deterministic metric calculator for the synthetic evaluation dataset. */
+public final class EvaluationRunner { private EvaluationRunner() {} public record Metrics(double recallAt5,double precisionAt5,double mrr,double staleRetrievalRate) {} public static Metrics calculate(int relevant,int retrievedRelevant,int firstRelevantRank,int stale,int retrieved) { return new Metrics(relevant==0?0:(double)retrievedRelevant/relevant,retrieved==0?0:(double)retrievedRelevant/Math.min(5,retrieved),firstRelevantRank<=0?0:1d/firstRelevantRank,retrieved==0?0:(double)stale/retrieved); } }

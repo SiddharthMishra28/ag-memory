@@ -1,0 +1,2 @@
+package com.example.memory.service; import com.example.memory.config.MemoryProperties; import org.springframework.stereotype.Service;
+@Service public class ScoringService { final MemoryProperties p; public ScoringService(MemoryProperties p){this.p=p;} public double score(double semantic,double lexical,double confidence,double importance,double recency){var w=p.retrieval;return w.semanticWeight*semantic+w.lexicalWeight*lexical+w.confidenceWeight*confidence+w.importanceWeight*importance+w.recencyWeight*recency;} }
